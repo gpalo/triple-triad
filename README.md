@@ -7,6 +7,10 @@
 
 Both folders have a `blue` and a `pink` set.
 
+## Disclaimer
+
+Some cards may have slight visual errors in the details. The artwork was AI generated from low-res reference images of the in-game cards and/or genuine cards that were produced at some point. I was short on time, so my bar for each card was whether it captures the general essence of the card and looks good, not whether it's a perfect match.
+
 ## Printing
 
 Use the makeplayingcards.com online editor to set up your deck. If in doubt, it's probably best to contact them to check that your deck is set up the right way.
