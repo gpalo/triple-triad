@@ -31,4 +31,4 @@ Proxxied runs in the browser, so there's nothing to install.
 1. Set the card size to **Standard (63.0mm x 88.0mm)**.
 2. Upload the images with **Without Bleed**. Proxxied adds the bleed around each card.
 3. Turn on the cut guides and export to PDF.
-4. Print at **100% scale**, not "Scale to Fit", or the cards come out the wrong size. It's worth measuring the first page with a ruler before printing the rest.
+4. Print at **100% scale**, not "Scale to Fit", or the cards come out the wrong size.
